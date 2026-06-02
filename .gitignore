@@ -1,0 +1,15 @@
+# 我们刚才生成的临时文件列表（不要上传）
+filelist.txt
+
+# 系统自动生成的文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 编辑器或 IDE 生成的配置文件夹
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.log
